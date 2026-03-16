@@ -87,35 +87,6 @@ All physical and numerical parameters are collected at the top of [fdtd_cloak_ma
 
 ---
 
-## Project Structure
-
-```
-2D-FDTD-Dispersive-Cloak/
-├── fdtd_cloak_main.m              ← Entry point: set parameters & run
-├── projectFDTD.m                  ← Original monolithic implementation
-├── src/                           ← Modular MATLAB functions
-│   ├── compute_tfsf_indices.m     ← TF/SF boundary index calculation
-│   ├── select_tfsf_corner.m       ← First-struck corner selection
-│   ├── compute_cloak_coefficients.m ← Drude dispersive FDTD coefficients
-│   ├── compute_upml_params.m      ← UPML stretching / conductivity matrices
-│   ├── update_Bx.m                ← Bx field update (curl of E + TF/SF)
-│   ├── update_By.m                ← By field update (curl of E + TF/SF)
-│   ├── update_Hx.m                ← Hx field update (dispersive / UPML)
-│   ├── update_Hy.m                ← Hy field update (dispersive / UPML)
-│   ├── update_Hinc.m              ← Auxiliary 1-D H incident update + ABC
-│   ├── update_Dz.m                ← Dz field update (curl of H + TF/SF)
-│   ├── update_Ez.m                ← Ez field update (Drude / UPML)
-│   ├── update_Einc.m              ← Auxiliary 1-D E incident update + source
-│   └── plot_Ez_field.m            ← Live E_z snapshot visualisation
-├── Images/                        ← Simulation output screenshots
-│   ├── 1.png  …  5.png
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
----
-
 ## Simulation Results
 
 ### Material parameter distributions
