@@ -1,0 +1,43 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mexa64
+*.mexmaci64
+*.mexw64
+*.mlapp
+*.mlx
+*.slx
+*.mdl
+*.slxc
+*.sltx
+*.mat
+slprj/
+codegen/
+
+# Output figures / results
+outputs/
+results/
+*.fig
+*.eps
+*.pdf
+!README.md
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary
+*.log
+*.tmp
+*.temp
+temp/
+tmp/
